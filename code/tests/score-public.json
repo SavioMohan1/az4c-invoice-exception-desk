@@ -1,0 +1,67 @@
+{
+  "cases": 5,
+  "score": 100.0,
+  "provider": "subq",
+  "per_case": [
+    {
+      "case_id": "UC1-S01",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "acb861eb21a04106b5f0304c76f76f97"
+    },
+    {
+      "case_id": "UC1-S02",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "7220ed07964942b3aadef42c548124c6"
+    },
+    {
+      "case_id": "UC1-S03",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "6e1b087e43004f448445b3d94624c928"
+    },
+    {
+      "case_id": "UC1-S04",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "1aa4cc73b33345b486800c2cdf1c1cd7"
+    },
+    {
+      "case_id": "UC1-S05",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "44fb010966fa4c6384212f553f057f93"
+    }
+  ]
+}

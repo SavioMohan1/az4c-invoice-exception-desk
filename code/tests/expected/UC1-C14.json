@@ -1,0 +1,17 @@
+{
+  "case_id": "UC1-C14",
+  "decision": "hold",
+  "reason_code": [
+    "QTY_SHORT"
+  ],
+  "amount": {
+    "value": 1181303.17,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "INV-23267-L1",
+    "GRN-5772",
+    "AP-POL §3.2"
+  ],
+  "needs_human": true
+}

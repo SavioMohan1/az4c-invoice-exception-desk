@@ -1,0 +1,17 @@
+{
+  "case_id": "UC1-C24",
+  "decision": "pay",
+  "reason_code": [
+    "CLEAN_MATCH"
+  ],
+  "amount": {
+    "value": 483566.77,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "PO-7819",
+    "GRN-5771",
+    "AP-POL §3.1"
+  ],
+  "needs_human": false
+}

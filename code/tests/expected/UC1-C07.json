@@ -1,0 +1,16 @@
+{
+  "case_id": "UC1-C07",
+  "decision": "escalate",
+  "reason_code": [
+    "BANK_CHANGE_RISK"
+  ],
+  "amount": {
+    "value": 1522528.42,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "V-1033",
+    "AP-POL §5.1"
+  ],
+  "needs_human": true
+}

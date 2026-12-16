@@ -1,0 +1,17 @@
+{
+  "case_id": "UC1-C03",
+  "decision": "escalate",
+  "reason_code": [
+    "DUPLICATE"
+  ],
+  "amount": {
+    "value": 243413.12,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "PAY-9661",
+    "PO-7008",
+    "AP-POL §7.1"
+  ],
+  "needs_human": true
+}

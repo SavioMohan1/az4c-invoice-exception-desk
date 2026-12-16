@@ -1,0 +1,16 @@
+{
+  "case_id": "UC1-C11",
+  "decision": "hold",
+  "reason_code": [
+    "MISSING_GRN"
+  ],
+  "amount": {
+    "value": 4778371.31,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "PO-7420",
+    "AP-POL §6.1"
+  ],
+  "needs_human": true
+}

@@ -1,0 +1,3 @@
+/mock_system/
+/.env.*
+!/.env.example

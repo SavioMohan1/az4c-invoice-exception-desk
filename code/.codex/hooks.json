@@ -1,0 +1,49 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"import subprocess, sys; subprocess.run([sys.executable, '.az4c/log_event.py', 'codex'], check=True); print('{}')\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"import subprocess, sys; subprocess.run([sys.executable, '.az4c/log_event.py', 'codex'], check=True); print('{}')\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash|PowerShell|apply_patch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"import subprocess, sys; subprocess.run([sys.executable, '.az4c/log_event.py', 'codex'], check=True); print('{}')\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -c \"import subprocess, sys; subprocess.run([sys.executable, '.az4c/log_event.py', 'codex'], check=True); print('{}')\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

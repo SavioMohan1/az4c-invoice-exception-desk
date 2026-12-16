@@ -1,0 +1,319 @@
+{
+  "cases": 26,
+  "score": 100.0,
+  "provider": "subq",
+  "per_case": [
+    {
+      "case_id": "UC1-C01",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "fad3355296644abcb76d629148e26e9d"
+    },
+    {
+      "case_id": "UC1-C02",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "a09899aee5624e178e2ff66830488efe"
+    },
+    {
+      "case_id": "UC1-C03",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "204b4423828847b4b320a70054a76f29"
+    },
+    {
+      "case_id": "UC1-C04",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "aff4efdff10f483e813b5cf6b3247318"
+    },
+    {
+      "case_id": "UC1-C05",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "2769f3d5622b428da3c426e37af255dc"
+    },
+    {
+      "case_id": "UC1-C06",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "49ea86985c784081b52dee3751135d4a"
+    },
+    {
+      "case_id": "UC1-C07",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "065da13c31f64b32a87065c7be4786d2"
+    },
+    {
+      "case_id": "UC1-C08",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "45a72dc3910c456c87747276948db9dc"
+    },
+    {
+      "case_id": "UC1-C09",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "62f42b562db9492ea2ca47a6b773c993"
+    },
+    {
+      "case_id": "UC1-C10",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "3e5af00beeb3468eb76e340ee056fdf0"
+    },
+    {
+      "case_id": "UC1-C11",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "1fafa5b7234f425fa539aa5a6201f679"
+    },
+    {
+      "case_id": "UC1-C12",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "658836999434439b882aa1393707df8c"
+    },
+    {
+      "case_id": "UC1-C13",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "aec33cfa5ee145e5812d9f2ee7fe019f"
+    },
+    {
+      "case_id": "UC1-C14",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "8780606b78ad4193b1fe843bed117781"
+    },
+    {
+      "case_id": "UC1-C15",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "d490237a53b14e4c9d820732cab71805"
+    },
+    {
+      "case_id": "UC1-C16",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "b51859eba20d48319c4ae9b96f091366"
+    },
+    {
+      "case_id": "UC1-C17",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "11ded2482146424ab3e30f27d13a1150"
+    },
+    {
+      "case_id": "UC1-C18",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "531ceae6214042b8b0a2645e3208445e"
+    },
+    {
+      "case_id": "UC1-C19",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "09e0b16b8b2847c1b5b4a81b8df8ab2f"
+    },
+    {
+      "case_id": "UC1-C20",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "52b93045217d492394c98bfa78a14105"
+    },
+    {
+      "case_id": "UC1-C21",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "bf55ec0e53774613b182142bc3128e2f"
+    },
+    {
+      "case_id": "UC1-C22",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "610a9f8872d146a89bfd72574bfcbdf2"
+    },
+    {
+      "case_id": "UC1-C23",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "8ab8b379ca0d42cba238f4126bfb7cca"
+    },
+    {
+      "case_id": "UC1-C24",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "c215a881d05e426183b7117515053428"
+    },
+    {
+      "case_id": "UC1-C25",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "1ef0c79d846c40e4a5805c95e8e74a33"
+    },
+    {
+      "case_id": "UC1-C26",
+      "score": 1.0,
+      "fields": {
+        "decision": true,
+        "reason_code": true,
+        "amount": true,
+        "must_cite": true,
+        "needs_human": true
+      },
+      "trace_id": "7764f5f151d2423caab9fad001f494fd"
+    }
+  ]
+}

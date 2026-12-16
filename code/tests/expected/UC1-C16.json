@@ -1,0 +1,17 @@
+{
+  "case_id": "UC1-C16",
+  "decision": "hold",
+  "reason_code": [
+    "PRICE_VARIANCE"
+  ],
+  "amount": {
+    "value": 61703.1,
+    "tolerance": 1.0
+  },
+  "must_cite": [
+    "INV-20495-L4",
+    "PO-7838",
+    "AP-POL §3.3"
+  ],
+  "needs_human": true
+}
